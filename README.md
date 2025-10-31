@@ -1,39 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rick and Morty Explorer
 
-# lovecareTest-rick-and-morty
-Next.js 14 + Tailwind CSS project for exploring Rick &amp; Morty characters
+Aplikasi ini dibuat dengan **Next.js 14**, **TypeScript**, dan **Tailwind CSS**.  
+Tujuannya adalah menjelajahi karakter-karakter dari multiverse Rick & Morty dengan UI modern, clean, dan responsif ala travel portal website.
 
-## Getting Started
+## Fitur
 
-First, run the development server:
+- Daftar karakter lengkap dengan **pagination** dan **search filter**.
+- Detail karakter dengan informasi lengkap, gambar, dan status interaktif.
+- **Loading state**, error handling, dan UX smooth.
+- Animasi dan **motion** untuk transisi halaman dan interaksi.
+- UI modern, clean, minimalis, responsive.
+
+## Story
+
+Proyek ini dibuat untuk latihan membangun aplikasi Next.js dengan struktur komponen rapi.  
+Selama pengembangan, saya belajar:  
+- Integrasi data API publik (Rick and Morty API).  
+- Mengelola state dan efek samping dengan React hooks.  
+- Membuat search yang otomatis kembali ke default saat input kosong.  
+- Membuat UI modern dan responsif dengan Tailwind CSS.  
+- Menambahkan motion untuk meningkatkan interaktivitas dan transisi halaman.
+
+## Instalasi & Jalankan Lokal
+
+1. Clone repository:
 
 ```bash
+git clone https://github.com/RiskyAdit06/lovecareTest-rick-and-morty)
+
+2.Install Package  
+npm install
+
+3. Jalankan Aplikasi
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
